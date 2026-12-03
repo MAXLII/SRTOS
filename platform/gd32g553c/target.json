@@ -1,0 +1,22 @@
+{
+  "device": "GD32G553RE",
+  "cpu": "cortex-m33",
+  "fpu": "fpv5-sp-d16",
+  "defines": [
+    "GD32G5X3"
+  ],
+  "flash": 134217728,
+  "flash_kb": 512,
+  "ram": 536870912,
+  "ram_kb": 96,
+  "system": "vendor/Firmware/CMSIS/GD/GD32G5x3/Source/system_gd32g5x3.c",
+  "includes": [
+    "vendor/Firmware/CMSIS",
+    "vendor/Firmware/CMSIS/GD/GD32G5x3/Include",
+    "vendor/Firmware/GD32G5x3_standard_peripheral/Include",
+    "vendor/inc"
+  ],
+  "support_sources": [
+    "vendor/Firmware/GD32G5x3_standard_peripheral/Source/gd32g5x3_misc.c"
+  ]
+}

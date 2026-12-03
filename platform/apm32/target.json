@@ -1,0 +1,17 @@
+{
+  "device": "APM32F403RB",
+  "cpu": "cortex-m4",
+  "fpu": "fpv4-sp-d16",
+  "defines": [
+    "APM32F403"
+  ],
+  "flash": 134217728,
+  "flash_kb": 128,
+  "ram": 536870912,
+  "ram_kb": 32,
+  "system": "vendor/Libraries/Device/Geehy/APM32F4xx/Source/system_apm32f402_403.c",
+  "includes": [
+    "vendor/Libraries/CMSIS/Include",
+    "vendor/Libraries/Device/Geehy/APM32F4xx/Include"
+  ]
+}

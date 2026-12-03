@@ -1,0 +1,19 @@
+{
+  "device": "HC32F334KATI",
+  "cpu": "cortex-m4",
+  "fpu": "fpv4-sp-d16",
+  "defines": [
+    "HC32F334"
+  ],
+  "flash": 0,
+  "flash_kb": 128,
+  "ram": 536854528,
+  "ram_kb": 32,
+  "system": "vendor/Firmware/CMSIS/HDSC/hc32f3xx/Source/system_hc32f334.c",
+  "includes": [
+    "vendor/Firmware/CMSIS/HDSC/hc32f3xx/Include",
+    "vendor/Firmware/CMSIS/Include",
+    "vendor/Firmware/HC32_LL_Driver/inc",
+    "vendor/inc"
+  ]
+}

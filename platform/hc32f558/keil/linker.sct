@@ -1,0 +1,15 @@
+; SPDX-License-Identifier: MIT
+; linker.sct: Arm scatter layout for vectors, registration tables, RAM, and MSP.
+; Fix the exception vector table at the boot address.
+LR_VECTORS 0x00000000 0x400 {
+    ER_VECTORS 0x00000000 FIXED 0x400 { startup_hc32f558.o (RESET, +First) }
+}
+LR_FLASH 0x00000400 0x7FC00 {
+    ER_FLASH +0 {
+        *(InRoot$$Sections)
+        .ANY (+RO)
+    }
+    ; Keep the application initialization and task records together.
+    SRTOS_REGISTRY +0 ALIGN 4 { *(srtos_registry) }
+    RW_RAM 0x1FFF8000 0x20000 { .ANY (+RW +ZI) }
+}

@@ -1,0 +1,10 @@
+# Local compiler distribution
+/platform/gcc/arm-none-eabi/
+
+# Generated build output and local IDE files
+/platform/*/gcc/build/
+/platform/*/keil/build/
+/platform/*/keil/Objects/
+/platform/*/keil/Listings/
+/platform/*/keil/*.uvoptx
+/platform/*/keil/*.uvguix.*

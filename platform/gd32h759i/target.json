@@ -1,0 +1,23 @@
+{
+  "device": "GD32H759I",
+  "cpu": "cortex-m7",
+  "fpu": "fpv5-d16",
+  "defines": [
+    "GD32H73X_75X",
+    "GD32H73XI_75XI"
+  ],
+  "flash": 134217728,
+  "flash_kb": 3072,
+  "ram": 536870912,
+  "ram_kb": 128,
+  "system": "vendor/Firmware/CMSIS/GD/GD32H73x_75x/Source/system_gd32h73x_75x.c",
+  "includes": [
+    "vendor/Firmware/CMSIS",
+    "vendor/Firmware/CMSIS/GD/GD32H73x_75x/Include",
+    "vendor/Firmware/GD32H73x_75x_standard_peripheral/Include",
+    "vendor/inc"
+  ],
+  "support_sources": [
+    "vendor/Firmware/GD32H73x_75x_standard_peripheral/Source/gd32h73x_75x_misc.c"
+  ]
+}

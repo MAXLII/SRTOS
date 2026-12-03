@@ -1,0 +1,19 @@
+{
+  "device": "HC32F558QETJ",
+  "cpu": "cortex-m4",
+  "fpu": "fpv4-sp-d16",
+  "defines": [
+    "HC32F558"
+  ],
+  "flash": 0,
+  "flash_kb": 512,
+  "ram": 536838144,
+  "ram_kb": 128,
+  "system": "vendor/Firmware/CMSIS/HDSC/hc32f5xx/Source/system_hc32f558.c",
+  "includes": [
+    "vendor/Firmware/CMSIS/HDSC/hc32f5xx/Include",
+    "vendor/Firmware/CMSIS/Include",
+    "vendor/Firmware/HC32_LL_Driver/inc",
+    "vendor/inc"
+  ]
+}

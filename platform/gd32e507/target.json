@@ -1,0 +1,23 @@
+{
+  "device": "GD32E507ZE",
+  "cpu": "cortex-m33",
+  "fpu": "fpv5-sp-d16",
+  "defines": [
+    "GD32E50X",
+    "GD32E50X_CL"
+  ],
+  "flash": 134217728,
+  "flash_kb": 512,
+  "ram": 536870912,
+  "ram_kb": 128,
+  "system": "vendor/Firmware/CMSIS/GD/GD32E50x/Source/system_gd32e50x.c",
+  "includes": [
+    "vendor/Firmware/CMSIS",
+    "vendor/Firmware/CMSIS/GD/GD32E50x/Include",
+    "vendor/Firmware/GD32E50x_standard_peripheral/Include",
+    "vendor/inc"
+  ],
+  "support_sources": [
+    "vendor/Firmware/GD32E50x_standard_peripheral/Source/gd32e50x_misc.c"
+  ]
+}
